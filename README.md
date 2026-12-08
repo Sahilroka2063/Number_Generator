@@ -1,4 +1,4 @@
-# number_generator
+# Number_Generator
 
 A new Flutter project.
 
